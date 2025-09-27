@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پروژه</title>
+    <link rel="stylesheet" href="style/main.css">
+</head>
+<body>
+    <div class="menu">
+        <div class="menu-item active" data-target="p1">🎨 رنگ‌ها</div>
+        <div class="menu-item" data-target="p2">🕒 ساعت</div>
+        <div class="menu-item" data-target="p3">🔑 کپچا</div>
+        <div class="menu-item" data-target="p4">🎨 انتخاب رنگ</div>
+        <div class="menu-item" data-target="p5">➕➖ شمارنده</div>
+        <div class="menu-item" data-target="p6">🖱️ مختصات ماوس</div>
+        <div class="menu-item" data-target="p7">🎲 حدس عدد</div>
+        <div class="menu-item" data-target="p8">📜 جمله‌ساز</div>
+        <div class="menu-item" data-target="p9">🔁 معکوس متن</div>
+      </div>
+    
+      <div class="projects">
+        <!-- پروژه 1 -->
+        <div class="project active" id="p1">
+          <div class="color">
+            <div>
+              <button>reset</button>
+              <div class="b" name="b"></div>
+              <div class="r" name="r"></div>
+              <div class="g" name="g"></div>
+              <div class="p" name="p"></div>
+            </div>
+          </div>
+        </div>
+        <!-- پروژه 2 -->
+        <div class="project" id="p2">
+          <div class="clock-container">
+            <div id="time">--:--:--</div>
+            <div id="date">...</div>
+          </div>
+        </div>
+        <!-- پروژه 3 -->
+        <div class="project" id="p3">
+          <div class="box">
+            <button class="click">generate</button>
+            <div class="captcha"></div>
+            <input type="password" id="capt">
+            <span>*</span>
+            <button class="captBtn">✔</button>
+            <p></p>
+          </div>
+        </div>
+        <!-- پروژه 4 -->
+        <div class="project" id="p4">
+          <div class="color-picker">
+            <input type="color" id="picker">
+            <div class="color-display" id="display"></div>
+          </div>
+        </div>
+        <!-- پروژه 5 -->
+        <div class="project" id="p5">
+          <div class="counter">
+            <button id="dec">-</button>
+            <span id="count">0</span>
+            <button id="inc">+</button>
+          </div>
+        </div>
+        <!-- پروژه 6 -->
+        <div class="project" id="p6">
+          <div class="mouse-box" id="mouseBox">اینجا حرکت کن</div>
+          <div class="coords" id="coords">X: 0 , Y: 0</div>
+        </div>
+        <!-- پروژه 7 -->
+        <div class="project" id="p7">
+          <div class="guess-box">
+            <input type="number" id="guess" placeholder="عدد 1 تا 10">
+            <button id="check">حدس بزن</button>
+            <div class="guess-result" id="gResult"></div>
+          </div>
+        </div>
+        <!-- پروژه 8 -->
+        <div class="project" id="p8">
+          <button id="makeSentence">بساز</button>
+          <div class="sentence" id="sentence"></div>
+        </div>
+        <!-- پروژه 9 -->
+        <div class="project" id="p9">
+          <div class="reverse-box">
+            <input type="text" id="revInput" placeholder="متن...">
+            <button id="reverseBtn">معکوس</button>
+            <div class="reverse-result" id="revResult"></div>
+          </div>
+        </div>
+      </div>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>

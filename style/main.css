@@ -1,0 +1,154 @@
+*{
+    margin:0;padding:0;box-sizing:border-box;
+}
+body{
+  background:#0a0a0f;
+  color:#f5f5f5;
+  font-family:"Segoe UI",Tahoma,Geneva,Verdana,sans-serif;
+  display:flex;flex-direction:column;align-items:center;
+  min-height:100vh;
+  overflow-x:hidden;
+}
+.menu{
+  display:flex;flex-wrap:wrap;justify-content:center;
+  margin:20px;gap:0; /* اتصال آیتم‌ها */
+  border-bottom:2px solid #ff0033;
+  background:rgba(20,20,30,0.8);
+  border-radius:15px;
+  overflow:hidden;
+  box-shadow:0 0 20px rgba(255,0,50,.4);
+}
+.menu-item{
+  padding:12px 25px;
+  color:#ff3355;
+  cursor:pointer;
+  transition:all .3s;
+  position:relative;
+}
+.menu-item:not(:last-child){
+  border-right:1px solid rgba(255,0,50,0.4);
+}
+.menu-item.active{
+  color:#fff;
+  background:rgba(255,0,50,.15);
+  text-shadow:0 0 10px #ff3355,0 0 25px #ff0033;
+  animation:glowPulse 2s infinite alternate;
+}
+.menu-item:hover{
+  color:#fff;
+  text-shadow:0 0 8px #ff3355;
+}
+.projects{
+  width:100%;
+  max-width:700px;
+  margin:20px;
+}
+.project{
+  display:none;
+  padding:25px;
+  border:1px solid rgba(255,0,50,.4);
+  border-radius:20px;
+  background:linear-gradient(145deg,#141418,#0a0a0f);
+  box-shadow:0 0 25px rgba(255,0,50,.25);
+  animation:fadeIn .6s ease;
+}
+.project.active{display:block;}
+@keyframes fadeIn{
+  from{opacity:0;transform:translateY(20px);}
+  to{opacity:1;transform:translateY(0);}
+}
+@keyframes glowPulse{
+  from{box-shadow:0 0 10px rgba(255,0,50,.3);}
+  to{box-shadow:0 0 25px rgba(255,0,50,.6);}
+}
+/* پروژه 1  */
+div.color{
+    width:100%;
+    height:50vh;
+    background:#fff;
+    transition:.5s;
+    border-radius:15px;
+    overflow:hidden;
+}
+div.color>div{
+    height:50px;
+    display:inline-flex;
+    align-items:center;
+    gap:20px;
+    padding:20px;
+}
+div.color>div>div{
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    cursor:pointer
+    ;transition:.4s;
+    box-shadow:0 0 8px rgba(0,0,0,.4);
+}
+div.color>div>div:hover{transform:scale(1.2);}
+div.color>div>button{
+    all:unset;
+    width:100px;
+    height:30px;
+    background:#111;
+    color:#fff;
+    text-align:center;
+    border-radius:20px;
+    cursor:pointer;
+    transition:.3s;}
+div.color>div>button:hover{
+    background:#ff0033;
+    box-shadow:0 0 10px #ff3355;
+}
+.b{background:#b2f0ff!important}
+.r{background:#ffb2b2!important}
+.g{background:#b2ffb8!important}
+.p{background:#fad5ff!important}
+
+/*  پروژه 2  */
+.clock-container{width:300px;background:#151522;border-radius:20px;box-shadow:0 0 15px rgba(255,0,50,.4);margin:20px auto;padding:10px;animation:glowPulse 2s infinite alternate;}
+.clock-container div{font-family:Arial;width:100%;height:70px;text-align:center;line-height:70px;font-size:23px;color:#ff3355;text-shadow:0 0 10px #ff0033;}
+
+/* پروژه 3 */
+.box{width:300px;height:200px;background:#1e1e2a;border-radius:20px;box-shadow:0 0 15px rgba(255,0,50,.3);margin:20px auto;padding:20px;position:relative;}
+.box button.click,
+.box button.captBtn{all:unset;padding:5px 15px;background:#2a2a3a;color:#fff;border-radius:20px;cursor:pointer;transition:.3s;}
+.box button.click:hover,
+.box button.captBtn:hover{background:#ff0033;box-shadow:0 0 10px #ff3355;}
+.box .captcha{margin:20px 0;background:#2a2a3a;box-shadow:inset 0 0 8px rgba(255,0,50,.5);text-align:center;line-height:30px;color:#ff3355;font-size:20px;letter-spacing:2px;user-select:none;}
+.box input{all:unset;width:80%;height:30px;background:#2a2a3a;color:#fff;text-align:center;border-radius:10px;padding:0 10px;}
+.box span{position:absolute;width:20px;height:20px;background:#2a2a3a;right:80px;bottom:35px;border-radius:50%;cursor:pointer;text-align:center;color:#ff3355;box-shadow:0 0 5px rgba(255,0,50,.6);}
+.box p{color:#ff3355;font-size:12px;margin-top:5px;}
+
+/*  پروژه 4  */
+.color-picker input{width:150px;}
+.color-display{width:150px;height:150px;border-radius:15px;box-shadow:0 0 15px rgba(255,0,50,.5);transition:.4s;}
+.color-display:hover{transform:scale(1.05);}
+
+/* پروژه 5 */
+.counter{display:flex;align-items:center;gap:15px;justify-content:center;}
+.counter button{all:unset;width:40px;height:40px;background:#1c1c28;color:#ff3355;text-align:center;line-height:40px;border-radius:10px;cursor:pointer;box-shadow:0 0 10px rgba(255,0,50,.5);transition:.3s;}
+.counter button:hover{background:#ff0033;color:#fff;}
+.counter span{font-size:24px;color:#fff;text-shadow:0 0 10px #ff0033;}
+
+/*  پروژه 6  */
+.mouse-box{width:300px;height:200px;border:1px dashed #ff3355;margin:auto;display:flex;align-items:center;justify-content:center;border-radius:15px;transition:.3s;}
+.mouse-box:hover{background:rgba(255,0,50,.05);}
+.coords{margin-top:10px;text-align:center;font-size:18px;color:#ff3355;text-shadow:0 0 8px #ff0033;}
+
+/*  پروژه 7  */
+.guess-box input{padding:5px 10px;text-align:center;background:#1e1e2a;color:#fff;border:none;border-radius:10px;}
+.guess-box button{padding:5px 15px;border:none;border-radius:10px;background:#ff0033;color:#fff;cursor:pointer;transition:.3s;}
+.guess-box button:hover{box-shadow:0 0 10px #ff3355;}
+.guess-result{margin-top:10px;font-size:18px;color:#ff3355;text-shadow:0 0 10px #ff0033;}
+
+/*  پروژه 8  */
+#makeSentence{padding:5px 15px;border:none;border-radius:10px;background:#2a2a3a;color:#fff;cursor:pointer;transition:.3s;}
+#makeSentence:hover{background:#ff0033;box-shadow:0 0 10px #ff3355;}
+.sentence{margin-top:15px;font-size:20px;text-align:center;color:#fff;text-shadow:0 0 10px #ff0033;}
+
+/*  پروژه 9  */
+.reverse-box input{padding:5px 10px;text-align:center;background:#1e1e2a;color:#fff;border:none;border-radius:10px;}
+.reverse-box button{padding:5px 15px;border:none;border-radius:10px;background:#ff0033;color:#fff;cursor:pointer;transition:.3s;}
+.reverse-box button:hover{box-shadow:0 0 10px #ff3355;}
+.reverse-result{margin-top:10px;font-size:18px;color:#ff3355;text-shadow:0 0 10px #ff0033;}
